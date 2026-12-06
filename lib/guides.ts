@@ -136,22 +136,24 @@ export const GUIDES: Guide[] = [
   },
   {
     slug: "app-testers",
-    metaTitle: "App Testers & Mobile App Testers for Android | Test4Test",
+    metaTitle: "Android App Testers: Real Mobile Testers for Your App | Test4Test",
     description:
-      "Find real app testers for your Android app. Mobile app testers from a developer community install your build, use it daily for 14 days and send honest feedback. Free to start.",
+      "Find real Android app testers. Mobile app testers from a developer community install your build on their own phones, use it daily for 14 days and send honest feedback. Free to start.",
     keywords: [
+      "android app testers",
+      "android testers",
+      "testers for android app",
       "app testers",
       "mobile app testers",
-      "android app testers",
       "find app testers",
       "app testing community",
       "beta testers for android app",
       "real device testers",
     ],
-    eyebrow: "App testers",
-    h1: "Real app testers for your Android app",
+    eyebrow: "Android app testers",
+    h1: "Android app testers: real people, real phones, 14 days",
     answer:
-      "Test4Test is a community of Android developers who act as app testers for each other. You list your app, mobile app testers claim a slot, install it on real devices through Google Play and use it every day for 14 days, uploading a dated screenshot as proof. You get engaged testers, honest feedback and a closed test that meets Google Play's requirements.",
+      "Test4Test is a community of Android developers who act as Android app testers for each other. You list your app, mobile app testers claim a slot, install it on real devices through Google Play and use it every day for 14 days, uploading a dated screenshot as proof. You get engaged testers, honest feedback and a closed test that meets Google Play's requirements.",
     facts: [
       { label: "Active testers", value: "1,000+" },
       { label: "Apps listed", value: "800+" },

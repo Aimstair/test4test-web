@@ -106,7 +106,7 @@ Exchange apps automate the Reddit swap: you earn credits by testing other develo
 | [TestCrew](https://play.google.com/store/apps/details?id=com.testcrew) | 4 credits per test | 20 credits ($5 to buy) | Credits |
 | [TestDuo](https://play.google.com/store/apps/details?id=com.testduo.app) | One-to-one swap | Free | Daily screenshots |
 
-**Pros:** free, fast once you're active, and the testers are developers who know how closed testing works.
+**Pros:** free, fast once you're active, and the testers are developers who know how closed testing works. (More on finding [Android app testers through a developer community](/app-testers).)
 
 **Cons:** your time. You'll spend a few minutes a day opening other people's apps. Free routes also come with no refund if Google rejects you.
 

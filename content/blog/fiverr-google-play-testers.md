@@ -69,7 +69,7 @@ Some sellers say "real devices, no emulators." Others don't describe their teste
 
 ## Cheaper and safer alternatives
 
-- **Free:** tester-exchange apps, where you test other developers' apps in return. Test4Test asks every tester for a dated screenshot every day, so you can see who's actually opening your app.
+- **Free:** tester-exchange apps, where other developers act as your [Android app testers](/app-testers) and you test their apps in return. Test4Test asks every tester for a dated screenshot every day, so you can see who's actually opening your app.
 - **Paid with a guarantee:** a dedicated closed-testing service with a written refund or retest policy.
 - **Free and slow:** friends, family and community swaps.
 

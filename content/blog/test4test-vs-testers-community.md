@@ -12,7 +12,7 @@ keywords:
 related:
   - how-to-get-12-testers-google-play
   - test-for-test
-  - free-app-testers
+  - app-testers
 faq:
   - q: "Is Test4Test free?"
     a: "Yes. You earn 20 tokens for each app you test and a Basic listing costs 80 tokens, so four completed tests pay for a listing. Pro ($3.99/month) halves listing costs and Pro+ ($10/month) makes listings free."

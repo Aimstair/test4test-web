@@ -3,6 +3,7 @@
   // Static-only Cloudflare Worker: serves the `next build` export in ./out.
   // No Worker script, so requests never count against Worker invocation limits.
   "name": "test4test-web",
+  "account_id": "5570453316621e6a0a98ef7bc0c7850b",
   "compatibility_date": "2026-11-01",
   "routes": [
     { "pattern": "test4test.live", "custom_domain": true },

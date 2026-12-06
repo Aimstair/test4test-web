@@ -44,7 +44,7 @@ Getting 12 testers to opt in is the easy part. Keeping 12 testers opted in, and 
 
 ### 1. Recruit a buffer
 
-Get 15–20 testers, not 12. Whatever your source (friends, communities, a paid service or an exchange app), assume a few will fade.
+Get 15–20 testers, not 12. Whatever your source (friends, communities, a paid service or a community of [Android app testers](/app-testers)), assume a few will fade.
 
 ### 2. Tell testers the rules on day one
 
