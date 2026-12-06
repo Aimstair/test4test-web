@@ -1,0 +1,17 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  // Static-only Cloudflare Worker: serves the `next build` export in ./out.
+  // No Worker script, so requests never count against Worker invocation limits.
+  "name": "test4test-web",
+  "compatibility_date": "2026-11-01",
+  "routes": [
+    { "pattern": "test4test.live", "custom_domain": true },
+    { "pattern": "www.test4test.live", "custom_domain": true }
+  ],
+  "assets": {
+    "directory": "./out",
+    // /privacy -> privacy.html, matching how Vercel served the export
+    "html_handling": "auto-trailing-slash",
+    "not_found_handling": "404-page"
+  }
+}

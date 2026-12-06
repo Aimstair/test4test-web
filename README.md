@@ -6,8 +6,12 @@ Next.js (App Router, static export) + Tailwind CSS v4 + Motion.
 ```bash
 npm install
 npm run dev      # http://localhost:3000
-npm run build    # static site in ./out (deploy to Vercel or any static host)
+npm run build    # static site in ./out
+npm run preview  # build + serve ./out locally the way Cloudflare will
+npm run deploy   # build + deploy to Cloudflare (run `npx wrangler login` once first)
 ```
+
+Hosted on Cloudflare Workers static assets (`wrangler.jsonc`). Headers for assets live in `public/_headers`.
 
 ## Where things live
 
