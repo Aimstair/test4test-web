@@ -1,4 +1,5 @@
 import { FAQ, GOOGLE_GROUP_EMAIL, PLAY_URL } from "@/lib/content";
+import { getPosts } from "@/lib/blog";
 import { GUIDES } from "@/lib/guides";
 import { absoluteUrl } from "@/lib/seo";
 
@@ -22,6 +23,9 @@ Key facts:
 
 ## Guides
 ${GUIDES.map((g) => `- [${g.h1}](${absoluteUrl(`/${g.slug}`)}): ${g.description}`).join("\n")}
+
+## Blog
+${getPosts().map((p) => `- [${p.title}](${absoluteUrl(`/blog/${p.slug}`)}): ${p.description}`).join("\n")}
 
 ## FAQ
 ${FAQ.map((f) => `### ${f.q}\n${f.a}`).join("\n\n")}

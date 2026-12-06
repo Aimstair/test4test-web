@@ -115,21 +115,27 @@ export function articleLd({
   path,
   datePublished,
   dateModified,
+  author,
+  type = "Article",
 }: {
   title: string;
   description: string;
   path: string;
   datePublished: string;
   dateModified: string;
+  author?: { name: string; role: string };
+  type?: "Article" | "BlogPosting";
 }) {
   return {
-    "@type": "Article",
+    "@type": type,
     headline: title,
     description,
     mainEntityOfPage: absoluteUrl(path),
     datePublished,
     dateModified,
-    author: { "@id": ORG_ID },
+    author: author
+      ? { "@type": "Person", name: author.name, jobTitle: author.role, worksFor: { "@id": ORG_ID } }
+      : { "@id": ORG_ID },
     publisher: { "@id": ORG_ID },
     image: absoluteUrl("/opengraph-image"),
     about: { "@id": APP_ID },

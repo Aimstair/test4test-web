@@ -147,3 +147,21 @@ export const FAQ = [
     a: "No service can guarantee Google's decision. Test4Test gets you real, active, verified testers for the full 14 days, which is the part of the process you control.",
   },
 ];
+
+// Byline for blog posts (a named author helps E-E-A-T).
+export const AUTHOR = {
+  name: "Eric",
+  role: "Founder, Aimtera Labs",
+  bio: "Eric builds Android and web apps at Aimtera Labs, including Test4Test. He runs his own apps' Google Play closed tests through Test4Test, most recently Idle Cultivation and Reminder App.",
+};
+
+// Other products by the same publisher, shown on the blog ("Built by Aimtera Labs").
+export const OTHER_APPS = [
+  { name: "Clip It", text: "Save the last 15–60 seconds of gameplay with a double-tap.", href: "https://play.google.com/store/apps/details?id=com.aimteralabs.clipit" },
+  { name: "Speed Math", text: "Flash mental-math trainer, from beginner to Olympiad.", href: "https://play.google.com/store/apps/details?id=com.aimteralabs.speedmath" },
+  { name: "Speed Spell", text: "Spelling bee word game with 2,000+ words and 6 modes.", href: "https://play.google.com/store/apps/details?id=com.aimteralabs.speedspell" },
+  { name: "Idle Cultivation", text: "Idle xianxia RPG: cultivate from mortal to immortal.", href: "https://play.google.com/store/apps/details?id=com.aimteralabs.idlecultivation" },
+  { name: "Reminder App", text: "Private reminders you just type: birthdays, bills, errands.", href: "https://reminderapp.live/" },
+  { name: "Maison Carte", text: "Interactive greeting cards that live at a single link.", href: "https://maisoncarte.app/" },
+  { name: "pls follow me", text: "Multiplayer browser snake where the head gets the spotlight.", href: "https://plsfollow.me/" },
+];
